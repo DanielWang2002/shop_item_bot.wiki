@@ -14,8 +14,8 @@
 
 ### 丟棄身上所有物品並開始兌換
 - /m BotID start 兌換ID (兌換ID參考下兩張圖)  
-![image] (https://github.com/DanielWang2002/shop_item_bot/blob/main/pic/shop_item1.png)  
-![image] (https://github.com/DanielWang2002/shop_item_bot/blob/main/pic/shop_item2.png)
+![image](https://github.com/DanielWang2002/shop_item_bot/blob/main/pic/shop_item1.png)  
+![image](https://github.com/DanielWang2002/shop_item_bot/blob/main/pic/shop_item2.png)
 
 ### 停止兌換
 - /m BotID stop
